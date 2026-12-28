@@ -1,0 +1,1 @@
+Deduplicates VCF contact records or docker layer metadata configured by env vars into an NDJSON stream. Pass -q for quiet mode.
